@@ -1,7 +1,11 @@
 # Ryhnd-
 Aplikasi buat pdf 
 
-Versi pertama: **pilih foto, jadiin satu file PDF**, simpan, lalu bagikan.
+**DOCX jadi PDF rapih**: pilih file `.docx`, hasilnya PDF dengan gambar besar satu halaman penuh tanpa margin. Teksnya tetap teks (bisa dicari dan disalin). Jalan offline, tanpa server dan tanpa AI. Bisa juga bikin PDF dari foto.
+
+Belum didukung: susunan tabel (isinya jadi paragraf biasa), nomor atau bullet daftar, header/footer, catatan kaki, dan text box.
+
+Font yang dipakai (Comic Relief, Liberation, DejaVu) beserta lisensinya ada di `app/src/main/assets/fonts`.
 
 ## Cara dapet APK
 

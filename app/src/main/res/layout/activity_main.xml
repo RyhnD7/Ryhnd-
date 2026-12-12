@@ -15,7 +15,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Foto ke PDF"
+            android:text="Ryhnd PDF"
             android:textSize="28sp"
             android:textStyle="bold" />
 
@@ -24,7 +24,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:gravity="center"
-            android:text="Pilih foto, jadiin satu file PDF."
+            android:text="DOCX jadi PDF rapih, gambarnya full satu halaman."
             android:textSize="16sp" />
 
         <TextView
@@ -37,7 +37,13 @@
             android:textSize="18sp" />
 
         <Button
-            android:id="@+id/pick"
+            android:id="@+id/pickDocument"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Pilih DOCX" />
+
+        <Button
+            android:id="@+id/pickPhotos"
             android:layout_width="match_parent"
             android:layout_height="56dp"
             android:text="Pilih foto" />
@@ -46,7 +52,14 @@
             android:id="@+id/make"
             android:layout_width="match_parent"
             android:layout_height="56dp"
+            android:layout_marginTop="16dp"
             android:text="Buat PDF" />
+
+        <Button
+            android:id="@+id/open"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Buka PDF" />
 
         <Button
             android:id="@+id/share"

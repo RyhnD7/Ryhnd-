@@ -4,6 +4,7 @@
     <!-- Tidak butuh izin apa pun: foto dan PDF dipilih lewat pemilih file bawaan Android. -->
     <application
         android:allowBackup="true"
+        android:largeHeap="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:theme="@style/AppTheme">
