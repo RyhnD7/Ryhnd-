@@ -1,0 +1,37 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: '8.13'
+
+      - name: Build APK
+        run: gradle assembleDebug --stacktrace
+
+      - name: Taruh APK di halaman Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk RyhndPDF.apk
+          gh release create "build-${{ github.run_number }}-${{ github.run_attempt }}" RyhndPDF.apk \
+            --target "$GITHUB_SHA" \
+            --title "Ryhnd PDF build ${{ github.run_number }}" \
+            --notes "Download RyhndPDF.apk lalu install. Kalau gagal karena versi lama masih ada, uninstall dulu."
